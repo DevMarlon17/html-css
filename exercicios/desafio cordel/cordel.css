@@ -1,0 +1,66 @@
+@charset"UTF-8";
+body{
+    margin: 0;
+}
+#titulo{
+    font-family: 'Passion One', cursive;
+    font-weight: bold;
+    font-size: 45px;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 45px;
+    margin-top: -8px;
+    margin-left: -8px;
+    margin-right: -8px;
+    
+}
+#titulo>h2{
+    font-size: 20px;
+}
+a:hover{
+    text-decoration: underline;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+p{  
+    padding-top: 2px;
+    font-size: 65px;
+    padding: 50px;
+    font-family: 'Passion One', cursive;
+    text-align: justify;
+    white-space: pre-line;
+    
+}
+.imagem1{
+    margin-top: 50px;
+    background-position: bottom right;
+    max-width: 100%;
+    background-image: url(background001.jpg);
+    background-attachment: fixed;
+    height: 1030px;
+}
+.imagem2{
+    background-image:url(background002.jpg) ;
+    background-attachment: fixed;
+    height: 1080px;
+}
+.ajustes{
+    color: white;
+    background-color: rgba(12, 10, 10, 0.534);
+    margin-left: 35px;
+    width: 751px;
+}
+footer{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: -10px;
+    margin-right: -10px;
+    padding: 10px;
+    padding-bottom: 5px;
+    color: white;
+    text-align: center;
+    background-color: black;
+}
