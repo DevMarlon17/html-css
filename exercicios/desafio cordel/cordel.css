@@ -10,9 +10,7 @@ body{
     background-color: black;
     text-align: center;
     padding: 45px;
-    margin-top: -8px;
-    margin-left: -8px;
-    margin-right: -8px;
+    margin: 0;
     
 }
 #titulo>h2{
@@ -35,32 +33,49 @@ p{
     
 }
 .imagem1{
+    box-sizing: border-box;
     margin-top: 50px;
+    padding: 50px 0;
     background-position: bottom right;
-    max-width: 100%;
+    background-size: cover;
     background-image: url(background001.jpg);
     background-attachment: fixed;
-    height: 1030px;
+    min-height: clamp(500px,60vw,1300px);
 }
 .imagem2{
+    box-sizing: border-box;
+    padding: 40px 0;
     background-image:url(background002.jpg) ;
     background-attachment: fixed;
-    height: 1080px;
+    min-height: clamp(500px,60vw,1300px);
 }
 .ajustes{
     color: white;
     background-color: rgba(12, 10, 10, 0.534);
-    margin-left: 35px;
-    width: 751px;
+    box-sizing: border-box;
+    width: 50%;
+    margin-left: 45px;
+    max-width: calc(100% - 45px);
+    padding: 15px;
 }
 footer{
     font-size: 20px;
     font-weight: bold;
-    margin-left: -10px;
-    margin-right: -10px;
+    margin: 0;
     padding: 10px;
     padding-bottom: 5px;
     color: white;
     text-align: center;
-    background-color: black;
+    background-color: rgb(0, 0, 0);
+}
+@media screen and (max-width:1800px) {
+    #titulo{
+        font-size: 35px;
+        padding: 5px;
+    }
+    p{
+        font-size: clamp(16px,4vw,65px);
+    }
+
+
 }
